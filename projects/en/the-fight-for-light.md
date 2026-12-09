@@ -5,6 +5,7 @@ medium: Interactive website, data paintings, and a site-specific installation
   with acrylic paint
 dimensions: Variable dimensions
 year: "2026"
+cover: /imgs/the-fight-for-light/TheFightForLight_WEB_07.jpg
 category: sun
 ---
 This installation brings [The Right to Shade](https://marinagem.com/the-right-to-shade/), a research project examining shade disparities and corresponding heat indexes in Fortaleza, Brazil, into conversation with New York City’s ongoing fight for access to sunlight. Moving between the need for shade and the need for light, the work considers access to both as an unevenly distributed urban resource shaped by socio-economics, development, housing politics, and climate.
