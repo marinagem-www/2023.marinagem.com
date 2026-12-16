@@ -23,4 +23,4 @@ _Uma intervenção site-specific na parede e no chão da galeria traça a entrad
 _Maio em Nova York, 2026. Acrílica e látex sobre tela. 10 x 10 cm cada. Este trabalho bidimensiona os ângulos de incidência solar no mês de maio, entre 6h e 17h em Nova York, criando um relógio-calendário. Com o desenvolvimento de um software customizado, cada quadrado é dividido em áreas iguais de amarelo e cinza, um exercício utópico de distribuição equilibrada entre sol e sombra._
 
 ![]({{site.baseurl}}/imgs/the-fight-for-light/TheFightForLight_WEB_06.jpg)
-_Comissionado pela MESH_Arts, desenvolvi a identidade visual da exposição de forma a destacar as ferramentas criadas no projeto Direito à Sombra.._ 
+_Comissionado pela MESH_Arts, desenvolvi a identidade visual da exposição de forma a destacar as ferramentas criadas no projeto Direito à Sombra._ 
