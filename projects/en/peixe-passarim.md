@@ -1,10 +1,11 @@
 ---
 project_title: Bird Fish
-medium: 'Pantographic platform for public interaction'
+project_id: peixe-passarim
+medium: Pantographic platform for public interaction
 dimensions: Variable dimensions
-year: '2024'
-category: forest
+year: "2024"
 cover: imgs/peixe-passarim/peixe-passarim_00.jpg
+category: forest
 ---
 On a trip to the Amazon Forest during one of the biggest floods, I navigated the waters of a full river. The small boats sailed through the treetops, so much had the river risen. What souls lived in the water and in the canopy at the same time?
 
@@ -30,4 +31,3 @@ Combining this experience with the Parque Augusta in São Paulo - this very impo
 
 ![]({{site.baseurl}}/imgs/peixe-passarim/peixe-passarim_09.jpg)
 
-{% include youtube.html id="pUeYJKxA8yo" %}
