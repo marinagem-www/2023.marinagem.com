@@ -5,6 +5,7 @@ medium: Website interativo, pinturas, visualização de dados e instalação
   site-specific com tinta acrílica
 dimensions: Dimensões variáveis
 year: "2026"
+cover: /imgs/the-fight-for-light/TheFightForLight_WEB_07.jpg
 category: sun
 ---
 Esta instalação situa o projeto Direito à Sombra - que examina a acessibilidade à sombra e os índices de calor em Fortaleza, Brasil - em diálogo com o acesso à luz do sol em Nova York. Transitando entre a necessidade de sombra e a necessidade de luz, a obra considera o acesso a ambas como um recurso urbano distribuído de forma desigual, moldado por fatores socioeconômicos e históricos, desenvolvimento urbano e políticas de moradia e pela crise climática.
