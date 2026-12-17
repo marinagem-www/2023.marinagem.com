@@ -23,8 +23,6 @@ _Installation view at Bienal Sur, at the Museum of Contemporary Art of Rosario, 
 _Installation view at BIENALSUR 2021, Rosario, Argentina._
 {% endcomment %}
 
-TheSplash_MESH_WEB_01
-
 ![]({{site.baseurl}}/imgs/the-splash/TheSplash_MESH_WEB_01.jpg)
 
 ![]({{site.baseurl}}/imgs/the-splash/TheSplash_MESH_WEB_02.jpg)
