@@ -1,10 +1,11 @@
 ---
-project_title: Onda de Calor
+project_title: Ondas de Calor
+project_id: heatwave
 medium: Instalação sonora em técnicas mistas
 dimensions: Dimensões variáveis
-year: '2024'
-category: water
+year: "2024"
 cover: imgs/heatwave/heatwave_01_WEB.jpg
+category: water
 ---
 De tempos em tempos, motores sincronizados evocam uma chuva ácida metálica na galeria, usando paus-de-chuva industrializados, criando assim um ritual mecanizado desprovido de sentido em uma era em chamas.
 
