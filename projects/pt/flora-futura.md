@@ -5,7 +5,7 @@ medium: Instalação com galhos, tinta acrílica, software customizado, luzes e 
 dimensions: Dimensões variáveis
 year: "2026"
 cover: /imgs/flora-futura/florafutura_06_WEB.jpg
-category: sun
+category: forest
 ---
 A partir de investigações sobre transformação ambiental, colapso climático e construção artificial da paisagem, Flora Futura (ou a dança da sobrevivência) dialoga diretamente com o projeto ESECAFLOR, desenvolvido pelo Museu Paraense Emílio Goeldi e pela Universidade Federal do Pará (UFPA) na Floresta Nacional de Caxiuanã. O experimento científico, em andamento há mais de duas décadas, simula condições de seca extrema para investigar como a floresta amazônica responde a uma redução prolongada das chuvas. A instalação imagina uma paisagem futura marcada pela sobrevivência precária das espécies, transformando dados científicos em uma projeção sensível e especulativa do futuro.
 
