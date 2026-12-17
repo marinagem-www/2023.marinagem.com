@@ -16,14 +16,12 @@ category: water
 ![]({{site.baseurl}}/imgs/the-splash/ElChapuzon_Bienal_4.jpg)
 
 ![]({{site.baseurl}}/imgs/the-splash/ElChapuzon_Bienal_5.jpg)
-_Vista da instalação na Bienal Sur, no Museo de Arte Contemporáneo de Rosario, Argentina.__
+_Vista da instalação na Bienal Sur, no Museo de Arte Contemporáneo de Rosario, Argentina._
 
 {% comment %}
 ![]({{site.baseurl}}/imgs/the-splash/ElChapuzon_Bienal_6.jpg)
 _Vista da instalação na BIENALSUR 2021, Rosario, Argentina._
 {% endcomment %}
-
-TheSplash_MESH_WEB_01
 
 ![]({{site.baseurl}}/imgs/the-splash/TheSplash_MESH_WEB_01.jpg)
 
