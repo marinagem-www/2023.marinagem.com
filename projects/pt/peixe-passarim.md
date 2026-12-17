@@ -1,10 +1,11 @@
 ---
 project_title: Peixe Passarim
-medium: 'Plataforma pantográfica para uso público'
+project_id: peixe-passarim
+medium: Plataforma pantográfica para uso público
 dimensions: Dimensões Variáveis
-year: '2024'
-category: forest
+year: "2024"
 cover: imgs/peixe-passarim/peixe-passarim_00.jpg
+category: forest
 ---
 Em uma viagem à Floresta Amazônica durante uma das maiores enchentes, naveguei pelas águas de um rio bem cheio. Os pequenos barcos navegavam pelas copas das árvores, tanto o rio tinha subido. Que alma era aquela que vivia na água e na copa das árvores ao mesmo tempo?
 
@@ -30,4 +31,3 @@ De maneira a transpor parte desta experiência para o contexto urbano, nasceu Pe
 
 ![]({{site.baseurl}}/imgs/peixe-passarim/peixe-passarim_09.jpg)
 
-{% include youtube.html id="pUeYJKxA8yo" %}
