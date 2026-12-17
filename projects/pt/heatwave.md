@@ -1,7 +1,7 @@
 ---
 project_title: Ondas de Calor
 project_id: heatwave
-medium: Instalação sonora em técnicas mistas
+medium: Instalação sonora com motores e pau de chuva customizados
 dimensions: Dimensões variáveis
 year: "2024"
 cover: imgs/heatwave/heatwave_01_WEB.jpg
